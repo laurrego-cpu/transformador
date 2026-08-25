@@ -1,0 +1,12 @@
+[project]
+name = "transformador"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "humero-sphere",
+]
+
+[tool.uv.sources]
+humero-sphere = { git = "https://github.com/jeruah/humerus.git" }
